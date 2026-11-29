@@ -1,0 +1,54 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout>
+  <main class="flex flex-col items-center justify-center min-h-screen p-4 bg-linear-to-br from-blue-500 to-blue-100">
+
+  <div class="w-187.5 h-125 bg-white rounded-4xl p-5 flex">
+    <div class=" w-full">
+
+      <div class=" h-32 flex justify-around items-center flex-col">
+        <h1 class="text-7xl text-sky-400">เข้าสู่ระบบ</h1>
+        <p>ยังไม่ได้ลงทะเบียนใช่ไหม? <a href="#" class="text-sky-400">คลิกที่นี่เพื่อสมัครสมาชิก</a> </p>
+      </div>
+
+      <div class="flex flex-col gap-4 p-5  w-full justify-center items-center
+       [&_input]:outline-none [&_input]:focus:border-sky-400 [&_input]:border [&_input]:w-[75%] [&_input]:h-16 [&_input]:rounded-3xl [&_input]:p-2.5">
+        <input type="text" placeholder="ชื่อผู้ใช้" />
+        <input type="password" placeholder="รหัสผ่าน" />
+      </div>
+
+      <div class="w-full  flex justify-around items-center">
+        <div>
+          <input type="checkbox" id="remember" />
+          <label for="remember"> จดจำฉัน</label>
+        </div>
+          <a href="#" class="text-sky-400">ลืมรหัสผ่าน?</a>
+
+          
+      </div>
+
+         <div class=" h-32 flex justify-center items-center">
+         <button id="btn" class="bg-linear-to-r from-blue-300
+          via-sky-500 to-blue-600 bg-size-[200%_auto]
+          bg-left hover:bg-right text-white w-72 h-20 rounded-2xl transition-all
+           duration-500 ease-in-out cursor-pointer">เข้าสู่ระบบ</button>
+        </div>
+
+    </div>
+  </div>
+  </main>
+
+  <script>
+    const btn = document.getElementById('btn');
+    btn?.addEventListener('click', () => {
+      console.log(`Hello`)
+    })
+
+
+
+
+  </script>
+
+</Layout>
